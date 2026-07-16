@@ -1,0 +1,16 @@
+# Core
+neo4j>=5.20.0
+python-dotenv>=1.0.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+
+# ── Provider integration ────────────────────────────────────────────────
+# Install the LangChain package for whichever provider you set via
+# LLM_PROVIDER in .env — see README.md for the full table. Only one required.
+langchain-google-genai>=2.0.0   # LLM_PROVIDER=google_genai (Gemini)
+# langchain-anthropic>=0.3.0    # LLM_PROVIDER=anthropic (Claude)
+# langchain-openai>=0.2.0       # LLM_PROVIDER=openai (GPT)
+# langchain-groq>=0.2.0         # LLM_PROVIDER=groq
+# langchain-mistralai>=0.2.0    # LLM_PROVIDER=mistralai
+# langchain-xai>=0.1.0          # LLM_PROVIDER=xai (Grok)
+# langchain-ollama>=0.2.0       # LLM_PROVIDER=ollama (local, no API key)

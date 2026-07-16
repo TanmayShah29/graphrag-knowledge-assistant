@@ -1,0 +1,16 @@
+Anthropic was founded in 2021 by Dario Amodei and Daniela Amodei, former members of
+OpenAI's safety team. The company is best known for developing the Claude family of
+AI models. Dario Amodei serves as Anthropic's CEO.
+
+OpenAI was founded in 2015 by a group that included Sam Altman and Elon Musk. OpenAI
+is best known for developing the GPT family of models and the ChatGPT product.
+
+Before co-founding Anthropic, Dario Amodei worked at OpenAI, where he led the team
+that developed GPT-2 and GPT-3.
+
+Google DeepMind was formed from the merger of DeepMind and Google Brain. DeepMind was
+founded in 2010 by Demis Hassabis, Shane Legg, and Mustafa Suleyman. DeepMind is known
+for developing AlphaGo and the Gemini family of models.
+
+Mustafa Suleyman later left Google DeepMind to found Inflection AI, and subsequently
+joined Microsoft to lead Microsoft AI.
